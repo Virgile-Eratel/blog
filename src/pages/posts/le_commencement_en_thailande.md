@@ -51,9 +51,9 @@ Premier passage par Chiang Mai, découverte de la vielle ville qui est la premi�
 
 J'ai pris un taxi collectif pour arriver en bas du Doi Suthep Hiking Trail, qui fait monter toute la montagne à l'ouest de Chiang Mai, et être récompensé par un magnifique panorama de toute la ville ! 
 
-![vue panoramique](../../assets/images/PXL_20261119_075208279.jpg)
+![vue panoramique](../../assets/images/PXL_20261119_075208279.webp)
 
-![temple top trail](../../assets/images/PXL_20261119_081741635.jpg)
+![temple top trail](../../assets/images/PXL_20261119_081741635.webp)
 
 # Pai
 ### *(21/11/26 - 23/11/26)*
@@ -62,18 +62,18 @@ Et puis direction Pai (petite ville hippie) en mini van, environ 4h de route de 
 
 Séjour plutôt sympa, notamment une longue randonnée pour arriver à une magnifique cascade, il fallait traverser la rivière tout les 50 mètres sur 15km.
 
-![dans la cascade](../../assets/images/PXL_20261122_075948960.jpg)
+![dans la cascade](../../assets/images/PXL_20261122_075948960.webp)
 
-![coucher soleil Pai](../../assets/images/PXL_20261122_102300580.jpg)
+![coucher soleil Pai](../../assets/images/PXL_20261122_102300580.webp)
 
 # Chiang Mai
 ### *(24/11/26 - 25/11/26)*
 
 De retour sur Chiang Mai pour le festival **Loy Krathong**, je suis resté dans le centre ville, il y avait énormément de monde dans les rues, et la rivière qui traverse la ville était pleine de petits bateaux de fleurs avec des bougies et de l'encens, c'était magnifique !
 
-![rivière festival Chiang Mai](../../assets/images/PXL_20261124_121053029.jpg)
+![rivière festival Chiang Mai](../../assets/images/PXL_20261124_121053029.webp)
 
-![rue festival chiang mai](../../assets/images/PXL_20261124_142457732.jpg)
+![rue festival chiang mai](../../assets/images/PXL_20261124_142457732.webp)
 
 
 # Chiang Rai
@@ -83,25 +83,25 @@ Et puis après ce festival, direction Chiang Rai, dernière ville avant le Laos,
 
 J'ai loué mon premier scooter, et un jour plus tard, j'ai pris ma première amende (pas de permis international) 😝
 
-![virgile premier scoot](../../assets/images/PXL_20261126_093955299.jpg)
+![virgile premier scoot](../../assets/images/PXL_20261126_093955299.webp)
 
 Et puis avec ce magnifique véhicule, j'ai pu visiter pas mal d'endroits, des cascades, des temples, notamment le temple blanc, qui est magnifique, mais quelques chose semblait étrange, trop de touristes et pas de moines...
 
-![temple blanc Chiang Rai](../../assets/images/PXL_20261126_053036061.jpg)
+![temple blanc Chiang Rai](../../assets/images/PXL_20261126_053036061.webp)
 
 Pareil pour le Wat Huay Pla Kang (un bouda géant 70m de haut), un peu trop touristique mais très beau !
 
-![grand bouda chiang rai](../../assets/images/PXL_20261126_092459769.jpg)
+![grand bouda chiang rai](../../assets/images/PXL_20261126_092459769.webp)
 
 Et puis j'ai fait du temple avec beaucoup plus d'authenticité, et des singes partout !
 
-![temple singe](../../assets/images/PXL_20261127_075903654.jpg)
+![temple singe](../../assets/images/PXL_20261127_075903654.webp)
 
 Et puis des rando dans des paysages vraiment sauvage, calme, loin du bruit des villes 
 
-![nature 1](../../assets/images/PXL_20261127_060451284.jpg)
+![nature 1](../../assets/images/PXL_20261127_060451284.webp)
 
-![cave 1](../../assets/images/PXL_20261127_054818066.jpg)
+![cave 1](../../assets/images/PXL_20261127_054818066.webp)
 
 
 *To be continued...*
