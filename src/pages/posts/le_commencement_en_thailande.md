@@ -101,8 +101,11 @@ Et puis des rando dans des paysages vraiment sauvage, calme, loin du bruit des v
 
 ![nature 1](../../assets/images/PXL_20261127_060451284.webp)
 
-![cave 1](../../assets/images/PXL_20261127_054818066.webp)
+![paysage 1 thai](../../assets/images/PXL_20261129_054017689.jpg)
 
+Passage par Akha FarmVille et ses moutons :)
+
+![Akha FarmVille](../../assets/images/PXL_20261129_060205617.jpg)
 
 *To be continued...*
 
