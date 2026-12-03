@@ -77,7 +77,7 @@ De retour sur Chiang Mai pour le festival **Loy Krathong**, je suis resté dans 
 
 
 # Chiang Rai
-### *(25/11/26 - ?)*
+### *(25/11/26 - 29/11/25)*
 
 Et puis après ce festival, direction Chiang Rai, dernière ville avant le Laos, je vais y rester plusieurs jours, me poser un peu :)
 
@@ -107,5 +107,10 @@ Passage par Akha FarmVille et ses moutons :)
 
 ![Akha FarmVille](../../assets/images/PXL_20261129_060205617.webp)
 
-*To be continued...*
+
+Le 30 novembre réveil vers 4h40 pour partir vers le Laos :)
+
+Pour la suite, voir [Passage par le Laos](https://virgilemarty.fr/posts/passage_par_le_laos/) !
+
+
 
