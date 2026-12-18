@@ -51,6 +51,67 @@ Et puis dans la soirée, on s'est retrouvé dans le jardin d'un habitant par pur
 
 ![avec proprio laos](../../assets/images/IMG-20261202-WA0014.webp)
 
+# Vang Vieng 
+###  *(04/12/26 - 06/12/26)*
+
+Si Luang Prabang m'a laissé sur un sentiment assez mitigé, Vang Vieng à été vraiment génial ! C'est une petite ville mais en forte croissance, elle vie, et c'est sublime ! 
+
+![view point vang vieng](../../assets/images/PXL_20261204_071056416~2.jpg)
+
+Les nombreux lagoon de la ville permettent de passer des après midi au frais dans un coin magnifique !
+
+![lagoon 3](../../assets/images/PXL_20261204_085138791.jpg)
+
+If you know, you know... 😝
+![jungle projet](../../assets/images/PXL_20261204_134857686.jpg)
+
+Et un sunrise en montgolfière, juste magnifique !
+![selfie mongolfiere](../../assets/images/PXL_20261205_233531975~2.jpg)
+![paysage mongolfiere](../../assets/images/PXL_20261205_233616872.jpg)
+
+![sunset vang vieng](../../assets/images/PXL_20261206_102231511.jpg)
+
+# Vientiane 
+###  *(07/12/26 - 08/12/26)*
+
+Point de passage, honnêtement je n'est rien fait ici 😅
+
+# Thakhek loop
+###  *(08/12/26 - 12/12/26)*
+
+Et depart pour ma première loop ! Le principe est très simple, tu loues un scooter et tu fais une boucle autours de la ville, pour découvrir la campagne, les villages...
+
+![loop image](../../assets/images/41aedc9c5393772884bf2309c7b4f3b3.webp)
+
+Depart solo, mais j'ai rencontré pas mal de gens sur la route ! 
+![moi devant cool pool](../../assets/images/PXL_20261210_071338104.jpg)
+
+![hamac village magnifique](../../assets/images/PXL_20261210_101105746.jpg)
+
+![bateau grotte](../../assets/images/PXL_20261211_023143004.jpg)
+
+J'ai essayé de travailler dans les champs avec les locaux, ils font ça de 5h du matin à 18h, c'est des monstres !
+
+![travail champs](../../assets/images/PXL_20261211_051443381.jpg)
+
+![the rock view point 1](../../assets/images/PXL_20261212_034904877.jpg)
+
+![the rock view point 2](../../assets/images/PXL_20261212_035111389.jpg)
+
+![moi sur scooter](../../assets/images/952373758_1193013439960644_4619712763957200639_n.jpg)
+
+Cette loop était magnifique, naturelle, avec très peu de touristes, même si la route c'était pas super, c'était tellement magnifique que c'est pour le moment la partie de mon voyage que j'ai préféré ! Surtout Ban Gnang
+
+J'ai donc fini la loop en groupe, à conq et ensemble on à enchaîner sur une autre loop, celle de Paksé ! Mais pour s'y rendre il ne faut pas oublier une horrible nuit en bus :)
+![bus de nuit](../../assets/images/PXL_20261212_143402243.jpg)
+
+# Paksé loop
+### *(13/12/26 - ?)*
+
+Et c'est reparti pour une loop !
+
+![Paksé loop](../../assets/images/Map.jpg)
+
 
 
 *To be continued...*
