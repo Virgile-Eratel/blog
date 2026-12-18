@@ -56,20 +56,20 @@ Et puis dans la soirée, on s'est retrouvé dans le jardin d'un habitant par pur
 
 Si Luang Prabang m'a laissé sur un sentiment assez mitigé, Vang Vieng à été vraiment génial ! C'est une petite ville mais en forte croissance, elle vie, et c'est sublime ! 
 
-![view point vang vieng](../../assets/images/PXL_20261204_071056416~2.jpg)
+![view point vang vieng](../../assets/images/PXL_20261204_071056416~2.webp)
 
 Les nombreux lagoon de la ville permettent de passer des après midi au frais dans un coin magnifique !
 
-![lagoon 3](../../assets/images/PXL_20261204_085138791.jpg)
+![lagoon 3](../../assets/images/PXL_20261204_085138791.webp)
 
 If you know, you know... 😝
-![jungle projet](../../assets/images/PXL_20261204_134857686.jpg)
+![jungle projet](../../assets/images/PXL_20261204_134857686.webp)
 
 Et un sunrise en montgolfière, juste magnifique !
-![selfie mongolfiere](../../assets/images/PXL_20261205_233531975~2.jpg)
-![paysage mongolfiere](../../assets/images/PXL_20261205_233616872.jpg)
+![selfie mongolfiere](../../assets/images/PXL_20261205_233531975~2.webp)
+![paysage mongolfiere](../../assets/images/PXL_20261205_233616872.webp)
 
-![sunset vang vieng](../../assets/images/PXL_20261206_102231511.jpg)
+![sunset vang vieng](../../assets/images/PXL_20261206_102231511.webp)
 
 # Vientiane 
 ###  *(07/12/26 - 08/12/26)*
@@ -84,33 +84,33 @@ Et depart pour ma première loop ! Le principe est très simple, tu loues un sco
 ![loop image](../../assets/images/41aedc9c5393772884bf2309c7b4f3b3.webp)
 
 Depart solo, mais j'ai rencontré pas mal de gens sur la route ! 
-![moi devant cool pool](../../assets/images/PXL_20261210_071338104.jpg)
+![moi devant cool pool](../../assets/images/PXL_20261210_071338104.webp)
 
-![hamac village magnifique](../../assets/images/PXL_20261210_101105746.jpg)
+![hamac village magnifique](../../assets/images/PXL_20261210_101105746.webp)
 
-![bateau grotte](../../assets/images/PXL_20261211_023143004.jpg)
+![bateau grotte](../../assets/images/PXL_20261211_023143004.webp)
 
 J'ai essayé de travailler dans les champs avec les locaux, ils font ça de 5h du matin à 18h, c'est des monstres !
 
-![travail champs](../../assets/images/PXL_20261211_051443381.jpg)
+![travail champs](../../assets/images/PXL_20261211_051443381.webp)
 
-![the rock view point 1](../../assets/images/PXL_20261212_034904877.jpg)
+![the rock view point 1](../../assets/images/PXL_20261212_034904877.webp)
 
-![the rock view point 2](../../assets/images/PXL_20261212_035111389.jpg)
+![the rock view point 2](../../assets/images/PXL_20261212_035111389.webp)
 
-![moi sur scooter](../../assets/images/952373758_1193013439960644_4619712763957200639_n.jpg)
+![moi sur scooter](../../assets/images/952373758_1193013439960644_4619712763957200639_n.webp)
 
 Cette loop était magnifique, naturelle, avec très peu de touristes, même si la route c'était pas super, c'était tellement magnifique que c'est pour le moment la partie de mon voyage que j'ai préféré ! Surtout Ban Gnang
 
 J'ai donc fini la loop en groupe, à conq et ensemble on à enchaîner sur une autre loop, celle de Paksé ! Mais pour s'y rendre il ne faut pas oublier une horrible nuit en bus :)
-![bus de nuit](../../assets/images/PXL_20261212_143402243.jpg)
+![bus de nuit](../../assets/images/PXL_20261212_143402243.webp)
 
 # Paksé loop
 ### *(13/12/26 - ?)*
 
 Et c'est reparti pour une loop !
 
-![Paksé loop](../../assets/images/Map.jpg)
+![Paksé loop](../../assets/images/Map.webp)
 
 
 
