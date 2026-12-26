@@ -1,0 +1,57 @@
+---
+layout: ../../layouts/post.astro
+title: "Un Noël au Cambodge"
+pubDate: 2026-12-26description: "Le Laos m'a conquis voyons si le Cambodge y arrive également"
+author: "Virgile"
+isPinned: false
+excerpt: ""
+image:
+  src: ""
+  alt: ""
+tags: ["voyage"]
+---
+
+
+# Siem Reap 
+### *(22/12/26 - 26/12/26)*
+
+Après de longues heures de bus, nous voilà à Siem Reap au Cambodge, connu pour abriter les temples d'Angkor, le plus grand complexe religieux au monde avec ~400 km² et plus de 1000 temples !
+
+![Angkor 1](../../assets/images/1000034018.jpg)
+
+![Angkor 2](../../assets/images/1000034022.jpg)
+
+![Angkor 3](../../assets/images/1000034029.jpg)
+
+![Angkor 4](../../assets/images/1000034035.jpg)
+
+Photo d'Angkor Wat au lever du soleil
+
+![Angkor 5](../../assets/images/1000034163.jpg)
+
+![le groupe](../../assets/images/1000034101.jpg)
+
+### Noël 
+
+Avec l'hostel, on à fait un bon repas, le 24 puis le 25, et pour le réveillon un magnifique coucher de soleil dans les rizières du countryside de Siem Reap
+
+![noel sunset](../../assets/images/1000034185.jpg)
+
+Réveillon sous 30° avec un bon BBQ, le cerveau ne comprends plus rien à ce niveau là mais on profite du moment !
+
+![noel bbq](../../assets/images/1000034188.jpg)
+
+![noel](../../assets/images/1000034335.jpg)
+
+Secret Santa entre nous !
+
+![secret santa](../../assets/images/1000034284.jpg)
+
+Et le 26 on quitte Siem Reap avec Alice pour Battambang, laissant Boo et Aufy qui partent vers Chiang Mai en Thaïlande, ce n'est qu'un au-revoir !
+
+![chao Boo et Aufy](../../assets/images/1000034414.jpg)
+
+# Battambang 
+### *(26/12/26 - ?)*
+
+*To be continued...*
