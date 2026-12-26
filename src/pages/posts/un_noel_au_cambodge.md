@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/post.astro
 title: "Un Noël au Cambodge"
-pubDate: 2026-12-26description: "Le Laos m'a conquis voyons si le Cambodge y arrive également"
+pubDate: 2026-12-26
+description: "Le Laos m'a conquis voyons si le Cambodge y arrive également"
 author: "Virgile"
 isPinned: false
 excerpt: ""
