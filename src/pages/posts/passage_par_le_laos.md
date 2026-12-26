@@ -213,4 +213,3 @@ En quittant Don Det on réduit également notre groupe, Cyprien part vers la Tha
 
 La suite de mon voyage va m'emmener au Cambodge, vous pouvez continuer la lecture avec  [Un Noël au Cambodge](https://virgilemarty.fr/posts/un_noel_au_cambodge/) !
 
-*To be continued...*
