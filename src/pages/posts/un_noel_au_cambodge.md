@@ -50,7 +50,9 @@ Secret Santa entre nous !
 
 Et le 26 on quitte Siem Reap avec Alice pour Battambang, laissant Boo et Aufy qui partent vers Chiang Mai en Thaïlande, ce n'est qu'un au-revoir !
 
-![chao Boo et Aufy](../../assets/images/1000034414.webp)
+![chao Aufy et Boo 1](../../assets/images/1000034620.jpg)
+
+![chao Aufy et Boo 2](../../assets/images/1000034619.jpg)
 
 # Battambang 
 ### *(26/12/26 - ?)*
